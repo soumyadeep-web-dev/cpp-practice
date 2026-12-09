@@ -1,19 +1,18 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
 
-int main(){
-
-int a;
-int b;
-cout <<"Give the first number"<<endl;
-cin>>a;
-
-cout <<"Give the second number"<<endl;
-cin>>b;
-
-cout<< "The sum is: "<<(a+b)<<endl;
-
-
-
-return 0; 
+int main() {
+    for (int i = 2; i <= 50; i++) {
+        bool isPrime = true;
+        for (int j = 2; j <i; j++) {
+            if (i % j == 0) {
+                isPrime = false;
+                break;
+            }
+        }
+        if (isPrime) {
+            cout << i << " ";
+        }
+    }
+    return 0;
 }
